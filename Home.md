@@ -25,6 +25,6 @@
 - [x] 用户选择对应的传感器节点  
 
 目前设计的APP界面如下：  
-[app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png)
+![app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png)
 ### Web
 待完成
