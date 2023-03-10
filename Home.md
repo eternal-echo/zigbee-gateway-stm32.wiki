@@ -21,7 +21,7 @@
 
 ### APP
 通过APP显示生理参数的数据和血压脉率的波形图：  
-![app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png)  
+![app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png){:height="50%" width="50%"}  
 
 - [x] 显示生理参数：血压（舒张压、收缩压）、血氧、体温、脉率
 - [x] 显示血压和脉率的波形图
