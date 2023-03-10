@@ -6,6 +6,9 @@
 依旧采用现有的软硬件，需要了解原有的生理参数的传输协议，便于协调器上进行适配。  
 
 ## 协调器
+当前方案使用STM32F103RET6核心板连接ESP8266或BC26模块，移植阿里云提供的LinkSDK来进行子设备管理并与阿里云IoT平台建立连接。  
+代码的架构图如下：   
+![image](https://user-images.githubusercontent.com/78364027/224266810-a648cba9-2be8-4a61-9320-3e57db805d44.png)
 ### 硬件
 - [x] 协调器网关使用STM32RET6作为主控，并且移植了RT-Thread实时操作系统
 - [ ] 通过CC2530 Zigbee模块接收传感器节点的数据(待确定）
@@ -15,16 +18,15 @@
 - [ ] 解析zigbee协调器接收到的节点的消息(节点和协调器的通信方式待确定，需要根据现有工程进行适配）
 - [x] 基于实现网关接入的功能，允许多个子设备通过网关接入阿里云  
 
- 
-目前已实现的协调器的嵌入式软件的架构图如下：   
-![image](https://user-images.githubusercontent.com/78364027/224266810-a648cba9-2be8-4a61-9320-3e57db805d44.png)
 
 ### APP
+通过APP显示生理参数的数据和血压脉率的波形图：  
+![app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png)  
+
 - [x] 显示生理参数：血压（舒张压、收缩压）、血氧、体温、脉率
 - [x] 显示血压和脉率的波形图
 - [x] 用户选择对应的传感器节点  
 
-目前设计的APP界面如下：  
-![app](https://user-images.githubusercontent.com/78364027/224270406-169dd226-2ff7-40c6-9372-8d3b6a41af40.png)
+
 ### Web
 待完成
